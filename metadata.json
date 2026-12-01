@@ -1,0 +1,6 @@
+{
+  "name": "DisasterLens AI",
+  "description": "Agentic AI-powered Disaster Assessment and Emergency Response System built with Gemini multimodal reasoning, multi-agent orchestration, and Leaflet geospatial intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

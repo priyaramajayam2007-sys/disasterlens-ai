@@ -1,0 +1,805 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "OpenStreetMap via Overpass API",
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "license": "ODbL (https://opendatacommons.org/licenses/odbl/)",
+    "attribution": "Map data © OpenStreetMap contributors",
+    "crs": "EPSG:4326",
+    "bbox": {
+      "south": 13.098,
+      "west": 80.128,
+      "north": 13.124,
+      "east": 80.166
+    },
+    "featureCount": 30,
+    "dataset": "facilities",
+    "downloadDate": "2026-12-01",
+    "osmBaseTimestamp": "2026-12-01T05:29:40Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/540658116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1499411,
+          13.1181104
+        ]
+      },
+      "properties": {
+        "osm_id": 540658116,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "hospital",
+        "name": "B.M.Orthopaedic Hospital",
+        "tags": {
+          "addr:district": "Tiruvallur",
+          "addr:full": "# 3/157, M.T.H.Road, ,Ambattur",
+          "addr:postcode": "600053",
+          "addr:state": "Tamil Nadu",
+          "amenity": "hospital",
+          "name": "B.M.Orthopaedic Hospital",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1621240490",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1549408,
+          13.1195338
+        ]
+      },
+      "properties": {
+        "osm_id": 1621240490,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "school",
+        "name": "Maha Ganesa Vidyalaya",
+        "tags": {
+          "amenity": "school",
+          "name": "Maha Ganesa Vidyalaya"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1621246558",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1572422,
+          13.1187083
+        ]
+      },
+      "properties": {
+        "osm_id": 1621246558,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "hospital",
+        "name": "Ashwini Eye Care",
+        "tags": {
+          "addr:district": "Tiruvallur",
+          "addr:full": "No.G4, Srivatsa Apartments, Plot No:196, Old Mth Road,Ambattur, Chennai",
+          "addr:postcode": "600053",
+          "addr:state": "Tamil Nadu",
+          "amenity": "hospital",
+          "emergency": "no",
+          "name": "Ashwini Eye Care",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4447078989",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1306967,
+          13.1179517
+        ]
+      },
+      "properties": {
+        "osm_id": 4447078989,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "school",
+        "name": "grace school",
+        "tags": {
+          "addr:city": "chennai",
+          "addr:postcode": "600118",
+          "addr:street": "senthil Nagar, MMC Post,",
+          "amenity": "school",
+          "name": "grace school",
+          "phone": "044-27231788"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6928800365",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1523131,
+          13.1185204
+        ]
+      },
+      "properties": {
+        "osm_id": 6928800365,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "hospital",
+        "name": "Dr.Bhats Eye Hospital",
+        "tags": {
+          "addr:district": "Tiruvallur",
+          "addr:full": "Vijoya Complex,No.1.M.J.H.Road,Ambattur,Chennai",
+          "addr:postcode": "600053",
+          "addr:state": "Tamil Nadu",
+          "amenity": "hospital",
+          "healthcare": "hospital",
+          "name": "Dr.Bhats Eye Hospital",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6929599461",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1504859,
+          13.1190773
+        ]
+      },
+      "properties": {
+        "osm_id": 6929599461,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "hospital",
+        "name": "Dr Rabindran's Health Care Center",
+        "tags": {
+          "addr:district": "Chennai",
+          "addr:full": "212 Mth Road, Ambattur",
+          "addr:postcode": "600010",
+          "addr:state": "Tamil Nadu",
+          "amenity": "hospital",
+          "healthcare": "hospital",
+          "name": "Dr Rabindran's Health Care Center",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6934340710",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1507749,
+          13.1184222
+        ]
+      },
+      "properties": {
+        "osm_id": 6934340710,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "hospital",
+        "name": "Om Shakthi Hospital",
+        "tags": {
+          "addr:district": "Tiruvallur",
+          "addr:full": "No. 11, Old B.O.B. St. Secretariate Colony",
+          "addr:postcode": "600053",
+          "addr:state": "Tamil Nadu",
+          "amenity": "hospital",
+          "name": "Om Shakthi Hospital",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6936328118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.146014,
+          13.1164154
+        ]
+      },
+      "properties": {
+        "osm_id": 6936328118,
+        "osm_type": "node",
+        "geometry_representation": "node_point",
+        "amenity": "clinic",
+        "name": "Sri Vaishnavi Nursing Home",
+        "tags": {
+          "addr:district": "Tiruvallur",
+          "addr:full": "C-57,2nd Main Road, Thiruvenkada Nagar, Ambattur",
+          "addr:postcode": "600053",
+          "addr:state": "Tamil Nadu",
+          "amenity": "clinic",
+          "name": "Sri Vaishnavi Nursing Home",
+          "source": "OpenGovernmentData"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/34629719",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1548749,
+          13.1184134
+        ]
+      },
+      "properties": {
+        "osm_id": 34629719,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Perunthalaivar Kamarajar Govt Girls High School",
+        "tags": {
+          "amenity": "school",
+          "name": "Perunthalaivar Kamarajar Govt Girls High School",
+          "name:etymology:wikidata": "Q522048",
+          "operator": "Government of Tamil Nadu",
+          "operator:type": "government"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/43157498",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1494176,
+          13.1168767
+        ]
+      },
+      "properties": {
+        "osm_id": 43157498,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Sir Ramaswamy Mudaliar Hr. Sec. School",
+        "tags": {
+          "amenity": "school",
+          "education": "school",
+          "name": "Sir Ramaswamy Mudaliar Hr. Sec. School",
+          "name:etymology:wikidata": "Q4787470",
+          "operator": "Department of School Education",
+          "operator:type": "government",
+          "operator:wikidata": "Q124309552",
+          "wikidata": "Q16934678",
+          "wikipedia": "en:Sir Ramaswami Mudaliar Higher Secondary School"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/349586216",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1441995,
+          13.1169159
+        ]
+      },
+      "properties": {
+        "osm_id": 349586216,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Thiruvengada Nagar School",
+        "tags": {
+          "amenity": "school",
+          "name": "Thiruvengada Nagar School"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/349587480",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1480196,
+          13.1164942
+        ]
+      },
+      "properties": {
+        "osm_id": 349587480,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "TI Matriculation Higher Secondary School",
+        "tags": {
+          "amenity": "school",
+          "name": "TI Matriculation Higher Secondary School",
+          "website": "https://tischool.org/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/354290251",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1460602,
+          13.1232317
+        ]
+      },
+      "properties": {
+        "osm_id": 354290251,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Essvee Hospital",
+        "tags": {
+          "amenity": "hospital",
+          "emergency": "yes",
+          "healthcare": "hospital",
+          "name": "Essvee Hospital"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/354452683",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1468899,
+          13.1227176
+        ]
+      },
+      "properties": {
+        "osm_id": 354452683,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Mahalakshmi Multi-Speciality Hospital",
+        "tags": {
+          "addr:street": "Chennai - Tiruttani - Renigunta Road",
+          "amenity": "hospital",
+          "emergency": "yes",
+          "healthcare": "hospital",
+          "name": "Mahalakshmi Multi-Speciality Hospital"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/354467887",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1482455,
+          13.1217932
+        ]
+      },
+      "properties": {
+        "osm_id": 354467887,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "clinic",
+        "name": "Iswarya Fertility Center",
+        "tags": {
+          "addr:city": "Chennai",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "Chennai - Tiruttani - Renigunta Road",
+          "amenity": "clinic",
+          "building": "yes",
+          "healthcare": "clinic",
+          "healthcare:speciality": "fertility;gynaecology",
+          "name": "Iswarya Fertility Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/354769082",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1544193,
+          13.1179841
+        ]
+      },
+      "properties": {
+        "osm_id": 354769082,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "clinic",
+        "name": "Urban Primary Health Center",
+        "tags": {
+          "addr:city": "Chennai",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "West Park Street",
+          "amenity": "clinic",
+          "building": "yes",
+          "healthcare": "clinic",
+          "name": "Urban Primary Health Center",
+          "operator": "Government of Tamil Nadu",
+          "operator:type": "government"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/817452165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1474079,
+          13.1149567
+        ]
+      },
+      "properties": {
+        "osm_id": 817452165,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "TI Matriculation Higher Secondary School",
+        "tags": {
+          "amenity": "school",
+          "name": "TI Matriculation Higher Secondary School",
+          "phone": "+91 44 2658 3266",
+          "school:gender": "mixed",
+          "website": "https://tischool.org/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/842358375",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1593257,
+          13.1194194
+        ]
+      },
+      "properties": {
+        "osm_id": 842358375,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Nathella Vidyodaya",
+        "tags": {
+          "amenity": "school",
+          "name": "Nathella Vidyodaya"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/843529201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.15496,
+          13.1195167
+        ]
+      },
+      "properties": {
+        "osm_id": 843529201,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Mahaganesa Government School",
+        "tags": {
+          "amenity": "school",
+          "name": "Mahaganesa Government School"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533501161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1472701,
+          13.1218701
+        ]
+      },
+      "properties": {
+        "osm_id": 1533501161,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Dr. Agarwal's Eye Hospital - Ambattur",
+        "tags": {
+          "addr:city": "Chennai",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "Chennai - Tiruttani - Renigunta Road",
+          "amenity": "hospital",
+          "emergency": "yes",
+          "healthcare": "hospital",
+          "healthcare:speciality": "ophthalmology",
+          "name": "Dr. Agarwal's Eye Hospital - Ambattur",
+          "operator": "Dr. Agarwal's Eye Hospital",
+          "operator:type": "private",
+          "operator:wikidata": "Q17052044"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533546775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.14985,
+          13.1210134
+        ]
+      },
+      "properties": {
+        "osm_id": 1533546775,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Mother's Speciality Hospital",
+        "tags": {
+          "amenity": "hospital",
+          "healthcare": "hospital",
+          "name": "Mother's Speciality Hospital"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533546776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1495211,
+          13.1209479
+        ]
+      },
+      "properties": {
+        "osm_id": 1533546776,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Mother's Hospital - General & Laparoscopic center",
+        "tags": {
+          "amenity": "hospital",
+          "healthcare": "hospital",
+          "name": "Mother's Hospital - General & Laparoscopic center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533550991",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1497316,
+          13.1238452
+        ]
+      },
+      "properties": {
+        "osm_id": 1533550991,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "clinic",
+        "name": "Swathi Fertility Centre",
+        "tags": {
+          "amenity": "clinic",
+          "building": "yes",
+          "healthcare": "clinic",
+          "healthcare:speciality": "fertility",
+          "name": "Swathi Fertility Centre"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533595574",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1512869,
+          13.1216415
+        ]
+      },
+      "properties": {
+        "osm_id": 1533595574,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "hospital",
+        "name": "Rakki Hospital",
+        "tags": {
+          "amenity": "hospital",
+          "healthcare": "hospital",
+          "name": "Rakki Hospital"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551462425",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1535287,
+          13.1165649
+        ]
+      },
+      "properties": {
+        "osm_id": 1551462425,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "P.J Gupta's High school",
+        "tags": {
+          "addr:postcode": "600053",
+          "addr:street": "High School Road",
+          "amenity": "school",
+          "education": "school",
+          "name": "P.J Gupta's High school",
+          "operator": "P.J. Gupta",
+          "operator:type": "private"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1553304910",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1531318,
+          13.1218054
+        ]
+      },
+      "properties": {
+        "osm_id": 1553304910,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "PNET Global School",
+        "tags": {
+          "addr:city": "Vijayalakshmipuram, Ambattur",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "Murugappa Reddy Street",
+          "amenity": "school",
+          "education": "school",
+          "grades": "1-10",
+          "name": "PNET Global School",
+          "operator": "Pasumpon Narayana",
+          "operator:type": "private"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1553304911",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1526911,
+          13.1221068
+        ]
+      },
+      "properties": {
+        "osm_id": 1553304911,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Aacini Matric Hr. Sec. School",
+        "tags": {
+          "addr:city": "Vijayalakshmipuram, Ambattur",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "Paneerselvam Street",
+          "amenity": "school",
+          "education": "school",
+          "name": "Aacini Matric Hr. Sec. School"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1554752867",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1470035,
+          13.1214595
+        ]
+      },
+      "properties": {
+        "osm_id": 1554752867,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "Hussain Memorial Matric Hr. Sec. School",
+        "tags": {
+          "addr:city": "Ambattur, Chennai",
+          "addr:district": "Chennai",
+          "addr:postcode": "600053",
+          "addr:street": "Nainiammal Street",
+          "alt_name": "Model School",
+          "amenity": "school",
+          "education": "school",
+          "name": "Hussain Memorial Matric Hr. Sec. School",
+          "operator": "Hussain Memorial",
+          "operator:type": "private",
+          "religion": "muslim"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1555049082",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1534067,
+          13.1126422
+        ]
+      },
+      "properties": {
+        "osm_id": 1555049082,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "clinic",
+        "name": "Urban Primary Health Center, Varadharajapuram",
+        "tags": {
+          "amenity": "clinic",
+          "building": "yes",
+          "healthcare": "clinic",
+          "name": "Urban Primary Health Center, Varadharajapuram",
+          "operator": "Government of Tamil Nadu",
+          "operator:type": "government"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1556740019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1590683,
+          13.1116696
+        ]
+      },
+      "properties": {
+        "osm_id": 1556740019,
+        "osm_type": "way",
+        "geometry_representation": "way_centroid",
+        "amenity": "school",
+        "name": "The Indian Public School",
+        "tags": {
+          "addr:city": "Ambattur",
+          "addr:district": "Chennai",
+          "addr:street": "Pattravakkam Road",
+          "amenity": "school",
+          "education": "school",
+          "grades": "Pre-KG to 8",
+          "name": "The Indian Public School"
+        }
+      }
+    }
+  ]
+}
