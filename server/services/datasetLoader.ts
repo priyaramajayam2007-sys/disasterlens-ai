@@ -1,5 +1,7 @@
+import fsSync from 'node:fs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type {
   DemGridDataset,
   LoadedPilotDatasets,
@@ -9,7 +11,20 @@ import type {
   OsmRoadFeature,
 } from '../../src/utils/geoContext.ts';
 
-const DEFAULT_DATASETS_DIR = path.resolve('public/datasets/chennai');
+function resolveDefaultDatasetsDir(): string {
+  const candidates = [
+    path.resolve(process.cwd(), 'public/datasets/chennai'),
+    path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../public/datasets/chennai'),
+  ];
+  for (const candidate of candidates) {
+    if (fsSync.existsSync(candidate)) {
+      return candidate;
+    }
+  }
+  return candidates[0];
+}
+
+const DEFAULT_DATASETS_DIR = resolveDefaultDatasetsDir();
 
 let cachedDefaultDatasets: LoadedPilotDatasets | null = null;
 

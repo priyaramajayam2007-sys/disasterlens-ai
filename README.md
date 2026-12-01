@@ -2,6 +2,9 @@
 
 An Agentic AI-powered Disaster Assessment and Emergency Response System built for the **PromptWars × TechSpark** hackathon.
 
+- **Live Demo:** [https://disasterlens-ai.onrender.com](https://disasterlens-ai.onrender.com)
+- **GitHub Repository:** [https://github.com/priyaramajayam2007-sys/disasterlens-ai](https://github.com/priyaramajayam2007-sys/disasterlens-ai)
+
 ## Architecture
 
 DisasterLens AI runs a full-stack TypeScript architecture with a React + Tailwind CSS command center frontend and a Node.js + Express backend that orchestrates a 3-agent sequential Gemini pipeline:
@@ -43,3 +46,12 @@ See `.env.example`:
 
 - `GEMINI_API_KEY` — Server-side Gemini API key (never exposed to browser bundles).
 - `PORT` — HTTP port (defaults to `3000`).
+
+## Deployment
+
+DisasterLens AI is hosted live on **Render**:
+
+- **Production URL:** [https://disasterlens-ai.onrender.com](https://disasterlens-ai.onrender.com)
+- **Build Command:** `npm install && npm run build`
+- **Start Command:** `npm start`
+- **Required Server Environment Variable:** Configure `GEMINI_API_KEY` in the Render service's **Environment** settings (kept strictly server-side).
