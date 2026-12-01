@@ -2,7 +2,7 @@
 
 An Agentic AI-powered Disaster Assessment and Emergency Response System built for the **PromptWars × TechSpark** hackathon.
 
-- **Live Demo:** [https://disasterlens-ai.onrender.com](https://disasterlens-ai.onrender.com)
+- **Live Demo:** (https://disasterlens-ai-alpha.vercel.app/)
 - **GitHub Repository:** [https://github.com/priyaramajayam2007-sys/disasterlens-ai](https://github.com/priyaramajayam2007-sys/disasterlens-ai)
 
 ## Architecture
@@ -49,9 +49,13 @@ See `.env.example`:
 
 ## Deployment
 
-DisasterLens AI is hosted live on **Render**:
+DisasterLens AI is hosted live on **Vercel**:
 
-- **Production URL:** [https://disasterlens-ai.onrender.com](https://disasterlens-ai.onrender.com)
-- **Build Command:** `npm install && npm run build`
-- **Start Command:** `npm start`
-- **Required Server Environment Variable:** Configure `GEMINI_API_KEY` in the Render service's **Environment** settings (kept strictly server-side).
+- **Live Demo:**-  [Open DisasterLens AI](https://disasterlens-ai-alpha.vercel.app/)
+- **Platform:** Vercel
+- **Framework:** Vite + React + Express API
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
+- **Required Environment Variable:** Configure `GEMINI_API_KEY` in Vercel Project Settings → Environment Variables (kept strictly server-side).
+
+**GitHub Repository:** https://github.com/priyaramajayam2007-sys/disasterlens-ai
